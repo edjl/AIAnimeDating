@@ -1,9 +1,6 @@
 
 **/.DS_Store
 
-AIDating/AIDating/Utils/Constants/SecurityConstants.swift
-AIDating/AIDating/GoogleService-Info.plist
-
 Webscrape-Upload/batch1-standingInParis/*
 Webscrape-Upload/config.py
 Webscrape-Upload/ai-dating-app-66c85-firebase-adminsdk-x5rpg-54fb591e26.json
