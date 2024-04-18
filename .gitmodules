@@ -1,0 +1,3 @@
+[submodule "AIDating"]
+	path = AIDating
+	url = https://github.com/edjl/AIDating
