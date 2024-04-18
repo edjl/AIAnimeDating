@@ -32,7 +32,6 @@ def uploadItem(localId, firebaseId):
     db = firestore.client()
     parts = re.split(r'[_.]', fileName)
     parts = parts[:-1]
-    randomName = random.choice(config.names)
 
     data = {
         "Image": {
@@ -52,10 +51,7 @@ def uploadItem(localId, firebaseId):
         "Text": {
             "Constellation": random.choice(config.constellations),
             "Job": random.choice(config.jobs),
-            "Name": {
-                "Culture": randomName[0],
-                "First": randomName[1]
-            }
+            "Name": random.choice(config.names)
         }
     }
     doc_ref = db.collection(config.collection).document(str(firebaseId))
@@ -67,7 +63,7 @@ def uploadItem(localId, firebaseId):
 def upload300():
     random_list = random.sample(range(1, 301), 300)
     for i in range(1, 301):
-        uploadItem(random_list[i-1], 300 + i)
+        uploadItem(random_list[i-1], 300 * (config.batchNum - 1) + i)
 
 
 
