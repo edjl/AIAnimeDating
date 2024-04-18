@@ -61,13 +61,15 @@ def uploadItem(localId, firebaseId):
     doc_ref = db.collection(config.collection).document(str(firebaseId))
     doc_ref.set(data)
 
+    print("Uploaded img " + str(localId) + " to " + str(firebaseId))
+
 
 def upload300():
     random_list = random.sample(range(1, 301), 300)
     for i in range(1, 301):
-        uploadItem(random_list[i-1], i)
+        uploadItem(random_list[i-1], 300 + i)
 
 
 
-#upload300()
-uploadItem(88, 1)
+upload300()
+#uploadItem(1, 301)
