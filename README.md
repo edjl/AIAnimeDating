@@ -8,4 +8,4 @@ The folder Webscrape-Upload is contains python scripts to download the images fr
 
 Will need to add these files:
   - Webscrape-Upload/config.py
-  - Webscrape-Upload/ai-dating-app-66c85-firebase-adminsdk-x5rpg-54fb591e26.json
+  - Webscrape-Upload/{name of some json file generated from firebase}.json
