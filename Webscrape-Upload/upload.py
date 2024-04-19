@@ -23,7 +23,8 @@ def uploadItem(localId, firebaseId):
     bucket = storage.bucket()
     fileName = find_filename_by_number(localId)
     local_image_path = config.imgFolder + "/" + fileName
-    destination_blob_name = "images/" + str(firebaseId) + ".png"
+    firebaseFolder = str(int((firebaseId - 1) / 1000))
+    destination_blob_name = "images/" + firebaseFolder + "/" + str(firebaseId) + ".png"
 
     blob = bucket.blob(destination_blob_name)
     blob.upload_from_filename(local_image_path)
@@ -68,4 +69,4 @@ def upload300():
 
 
 upload300()
-#uploadItem(1, 301)
+#uploadItem(119, 81)

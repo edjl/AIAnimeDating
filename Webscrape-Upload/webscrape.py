@@ -12,7 +12,7 @@ def download_image(args):
     # Go to https://perchance.org/ai-anime-generator to generate and get userKey (Inspect -> Network)
 
     cacheBust = random.random()
-    userKey = "7b7658dfab2c1e1341c74345b7c1a19e7893b5bdb75351b86d0598df8d30fbcc"
+    userKey = "6ea8d99981f4c8df7cd54c3dd23c7e5576020651702bc70885296edb89fb910a"
 
     # Make Image
 
@@ -27,7 +27,7 @@ def download_image(args):
     response = requests.get(url)
 
     if response.status_code != 200:
-        print("Second GET Error:", response.status_code)
+        print("First GET Error:", response.status_code)
         return
     data = response.json()
     image_id = str(data.get('imageId', ''))
@@ -39,7 +39,7 @@ def download_image(args):
     response = requests.get(url)
 
     if response.status_code != 200:
-        print("Third GET Error:", response.status_code)
+        print("Second GET Error:", response.status_code)
         return
     if not os.path.exists(config.imgFolder):
         os.makedirs(config.imgFolder)
