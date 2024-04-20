@@ -12,7 +12,7 @@ def download_image(args):
     # Go to https://perchance.org/ai-anime-generator to generate and get userKey (Inspect -> Network)
 
     cacheBust = random.random()
-    userKey = "6ea8d99981f4c8df7cd54c3dd23c7e5576020651702bc70885296edb89fb910a"
+    userKey = "b2c6cf00395407f6f796ee53c9814ebf355186067ec9c485bf4abeb74d73ffdb"
 
     # Make Image
 
@@ -20,7 +20,7 @@ def download_image(args):
     url = "https://image-generation.perchance.org/api/generate?"
     url += "prompt=(anime%20art%20of%20" + text + "%3A1.2)"
     url += "%2C%20masterpiece%2C%204k%2C%20best%20quality%2C%20anime%20art%2C%20(anime%20art%3A0.1)&seed=-1&resolution=512x768&guidanceScale=7"
-    url += "&negativePrompt=(worst%20quality%2C%20low%20quality%3A1.3)%2C%20bikini%2C%20child%2C%20nudity%2C%20low-quality%2C%20deformed%2C%20text%2C%20poorly%20drawn%2C%20hilariously%20bad%20drawing%2C%20bad%203D%20render"
+    url += "&negativePrompt=(worst%20quality%2C%20low%20quality%3A1.3)%2C%20mismatched%20eyes%2C%20child%2C%20nudity%2C%20low-quality%2C%20deformed%2C%20text%2C%20poorly%20drawn%2C%20hilariously%20bad%20drawing%2C%20bad%203D%20render"
     url += "&channel=ai-anime-generator&subChannel=public&userKey=" + userKey
     url += "&adAccessCode=ab6b5fac184535507df2ced3a4df82cce1db18ea325b4f12f44d36604e6b7444&requestId=0.016663292895597426&v=5dd43feed8b4e85ee891f7b733f0930b4a884f4dd45b3f84bdf9e48388f6e6a8"
     url += "&__cacheBust=" + str(cacheBust)
