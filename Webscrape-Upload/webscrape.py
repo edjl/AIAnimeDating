@@ -12,11 +12,11 @@ def download_image(args):
     # Go to https://perchance.org/ai-anime-generator to generate and get userKey (Inspect -> Network)
 
     cacheBust = random.random()
-    userKey = "b2c6cf00395407f6f796ee53c9814ebf355186067ec9c485bf4abeb74d73ffdb"
+    userKey = "921b7db5400336ce380782b0b6f6cd835099ed0da5a67972a15e87cf47a77ce7"
 
     # Make Image
 
-    text = hairLength + "%20" + hairColor + "%20hair%2C%20" + eyeColor + "%20eyed%2C%20(" + skinTone + "-skin)%20" + species + "%20girl%20" + action
+    text = hairLength + "%20" + hairColor + "%20hair%2C%20(symmetric%20" + eyeColor + "%20eyes with pupils)%2C%20(" + skinTone + "-skin)%20" + species + "%20girl%20with%20pants%20" + action
     url = "https://image-generation.perchance.org/api/generate?"
     url += "prompt=(anime%20art%20of%20" + text + "%3A1.2)"
     url += "%2C%20masterpiece%2C%204k%2C%20best%20quality%2C%20anime%20art%2C%20(anime%20art%3A0.1)&seed=-1&resolution=512x768&guidanceScale=7"
